@@ -1,0 +1,109 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow and soft backdrop glow underneath the emblem -->
+    <path
+        android:pathData="M 54,18 L 86,34 V 74 L 54,92 L 22,74 V 34 Z"
+        android:fillColor="#158B5CF6" />
+
+    <!-- Outer Hexagonal Tech Crest Frame/Shield -->
+    <path
+        android:pathData="M 54,20 L 84,35 V 73 L 54,88 L 24,73 V 35 Z"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="20"
+                android:endX="84"
+                android:endY="88">
+                <item android:color="#7DD3FC" android:offset="0.0" /> <!-- Light cyan/blue -->
+                <item android:color="#3682F6" android:offset="0.5" /> <!-- Regular blue -->
+                <item android:color="#C084FC" android:offset="1.0" /> <!-- Violet/Purple -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing graduation cap at the top section -->
+    <path
+        android:pathData="M 54,28 L 74,35 L 54,42 L 34,35 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="34"
+                android:startY="28"
+                android:endX="74"
+                android:endY="42">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#93C5FD" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M 42,39 V 45 C 42,48 66,48 66,45 V 39"
+        android:fillColor="#A5F3FC"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 64,35 L 68,43"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+
+    <!-- Open book/shield wings in the bottom section representing exams -->
+    <path
+        android:pathData="M 54,78 C 45,74 34,74 24,78 V 56 C 34,52 45,52 54,56 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="56"
+                android:endX="54"
+                android:endY="78">
+                <item android:color="#1E40AF" android:offset="0.0" />
+                <item android:color="#60A5FA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <path
+        android:pathData="M 54,78 C 63,74 74,74 84,78 V 56 C 74,52 63,52 54,56 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="56"
+                android:endX="84"
+                android:endY="78">
+                <item android:color="#60A5FA" android:offset="0.0" />
+                <item android:color="#1E40AF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- AI Spark star logo in the absolute dead center -->
+    <path
+        android:pathData="M 54,43 C 54,49 54,49 60,49 C 54,49 54,49 54,55 C 54,49 54,49 48,49 C 54,49 54,49 54,43 Z"
+        android:fillColor="#FDE047" /> <!-- Vibrant gold/yellow AI star -->
+
+    <!-- Connecting small computer network nodes around center representing "Ecosystem" -->
+    <path
+        android:pathData="M 52.5,50 A 1.5,1.5 0 1,1 55.5,50 A 1.5,1.5 0 1,1 52.5,50 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
